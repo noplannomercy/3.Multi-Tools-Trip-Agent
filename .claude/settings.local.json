@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tree:*)",
+      "Bash(python -c \"import json; data = json.load\\(open\\(''LQP Ultimate Agentic RAG AI Agent Template.json'', encoding=''utf-8''\\)\\); print\\(f''Total nodes: {len\\(data[\"\"nodes\"\"]\\)}''\\); print\\(''New nodes:''\\); [print\\(f''  - {node[\"\"name\"\"]}''\\) for node in data[''nodes''] if node[''name''] in [''Extract File Info'', ''Insert Document Metadata'', ''Process Docling Result'', ''Generate Embeddings'', ''Prepare for DB Insert'', ''Insert to PGVector'']]\")",
+      "Bash(python -c:*)"
+    ]
+  }
+}
